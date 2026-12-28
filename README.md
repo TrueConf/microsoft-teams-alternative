@@ -1,4 +1,4 @@
-# Microsoft Teams Alternative: TrueConf On-Premises Guide (2026)
+# Microsoft Teams Alternative: TrueConf On-Premises Guide
 
 TrueConf is an on-premises Microsoft Teams alternative that combines corporate messaging, video conferencing, and collaboration tools in a platform deployed on an organization's own server. It supports local data storage, encrypted communications, 4K video meetings with up to 2,000 participants, and operation within private corporate networks. Organizations can manage their communication infrastructure without relying on a public cloud service.
 
